@@ -35,7 +35,7 @@ All editable brand and catalogue data lives in a single file:
 
 ## Image Paths & Subfolder Hosting
 
-`vite.config.ts` sets `base: './'`, and image URLs are built through `getAssetUrl()` using `import.meta.env.BASE_URL`. This keeps images, styles, scripts, and the favicon working whether the site is served at a root domain or a GitHub Pages repository subfolder (`https://<username>.github.io/<repo>/`).
+`vite.config.ts` sets `base: '/SIENNA_shoppingwebsite/'`, and image URLs are built through `getAssetUrl()` using `import.meta.env.BASE_URL`. This keeps images, styles, scripts, and the favicon resolving cleanly at `https://bhadrasree2008.github.io/SIENNA_shoppingwebsite/`.
 
 ## Deploying to GitHub Pages
 

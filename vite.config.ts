@@ -4,7 +4,7 @@ import {fileURLToPath, URL} from 'node:url';
 import {defineConfig} from 'vite';
 
 export default defineConfig({
-  base: './',
+  base: '/SIENNA_shoppingwebsite/',
   plugins: [react(), tailwindcss()],
   optimizeDeps: {
     include: ['react', 'react-dom', 'react-dom/client', 'lucide-react'],
