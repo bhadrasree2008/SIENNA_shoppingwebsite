@@ -269,8 +269,8 @@ export function formatINR(amount: number): string {
 }
 
 /**
- * Resolves paths inside `public/` cleanly with Vite's configured `base`
- * (`/SIENNA_shoppingwebsite/`), ensuring images load on GitHub Pages.
+ * Resolves paths inside `public/` cleanly with Vite's `base: './'`,
+ * ensuring images work at root domains and GitHub Pages subfolders.
  */
 export function getAssetUrl(relativePath: string): string {
   const cleanPath = relativePath.replace(/^\/+/, '');
