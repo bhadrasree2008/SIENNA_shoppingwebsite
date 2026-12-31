@@ -1,0 +1,6 @@
+{
+  "name": "SIENNA",
+  "description": "Minimal, refined colour cosmetics and skin prep essentials designed for effortless everyday wear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
